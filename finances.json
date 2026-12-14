@@ -1,0 +1,14 @@
+{
+    "categories": [
+        "Salario total"
+    ],
+    "transactions": [
+        {
+            "title": "Salario",
+            "amount": 880000.0,
+            "category": "Salario total",
+            "transaction_type": "income",
+            "date": "13/12/2026"
+        }
+    ]
+}
