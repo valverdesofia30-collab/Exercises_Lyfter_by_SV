@@ -1,0 +1,22 @@
+{
+    "categories": [
+        "Salario",
+        "Salario prueba"
+    ],
+    "transactions": [
+        {
+            "title": "Salario prueba",
+            "amount": 880000.0,
+            "category": "Salario",
+            "transaction_type": "income",
+            "date": "06/12/2026"
+        },
+        {
+            "title": "Salario",
+            "amount": 880000.0,
+            "category": "Salario prueba",
+            "transaction_type": "income",
+            "date": "07/12/2026"
+        }
+    ]
+}
